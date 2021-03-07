@@ -17,3 +17,12 @@ This is the suggested setup, since it doesn't require you to modify your URL bar
 4. For the **Search engine** field, choose a descriptive name.
 5. for the **Keyword** field, use `go2`.
 6. For the URL, enter `http://localhost:8080/?keyword=%s`
+
+# Usage
+
+Once your browser is set up, you can access the redirector using combinations of keywords, tags, and optional parameters. Here are the different types of redirects one could enter.
+
+1. A bare keyword - `go2 yourkeyword`
+2. A keyword and tag - `go2 yourkeyword/tagname`
+3. A keyword, tag, and substitution parameter - `go2 yourkeyword/tagname/MyParameter`
+
