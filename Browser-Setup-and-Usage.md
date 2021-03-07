@@ -26,3 +26,4 @@ Once your browser is set up, you can access the redirector using combinations of
 2. A keyword and tag - `go2 yourkeyword/tagname`
 3. A keyword, tag, and substitution parameter - `go2 yourkeyword/tagname/MyParameter`
 
+If the path you entered represents an existing list of links, you will be redirected. Where you get redirected to is entirely dependent on the _behavior_ set on that keyword/list. If the path you entered was for a nonexistent keyword or the input was wrong in some way, you should be sent to the list page for that keyword with an error message, if necessary.
